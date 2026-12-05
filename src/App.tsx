@@ -2,7 +2,7 @@ import './Hub.css';
 
 const appUrl = 'https://contractorsight-pilot.onrender.com/';
 const consultingEmail = 'mailto:kreischtech@gmail.com?subject=KreischTech%20consulting%20inquiry';
-const testUrl = 'https://play.google.com/apps/testing/com.kreischtech.contractorsight';
+const playUrl = 'https://play.google.com/store/apps/details?id=com.kreischtech.contractorsight';
 
 export default function App() {
   return <div className="hub">
@@ -15,7 +15,7 @@ export default function App() {
         <p className="intro">We help owners build business plans, bring AI into the tools they already use, and automate repetitive work. Start with a new business idea or a process that takes too much of your team's time.</p>
         <div className="hub-actions">
           <a className="hub-button primary" href={consultingEmail}>Talk about your project</a>
-          <a className="hub-button secondary" href="#contractorsight">Explore ContractorSight</a>
+          <a className="hub-button secondary" href="/contractorsight">Explore Contractor Sight</a>
         </div>
       </section>
       <section className="hub-features" aria-labelledby="services-title">
@@ -27,8 +27,8 @@ export default function App() {
         </div>
       </section>
       <section className="hub-hero product-hero" id="contractorsight" aria-labelledby="product-title">
-        <div><p className="eyebrow">CONTRACTORSIGHT BY KREISCHTECH</p><h2 id="product-title">Turn jobsite photos into project plans</h2><p className="intro">Turn jobsite photos into useful observations, cost estimates, and next steps. Keep your projects moving—from the first walkthrough to the work ahead.</p><div className="hub-actions"><a className="hub-button primary" href={appUrl}>Open ContractorSight <span aria-hidden="true">↗</span></a><a className="hub-button secondary" href="#android">Get it on Android <span aria-hidden="true">↓</span></a></div><p className="fine">Use the web app on your phone, tablet, or computer.</p><a className="product-hunt-badge" href="https://www.producthunt.com/products/contractorsight-by-kreischtech?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-contractor-sight" target="_blank" rel="noopener noreferrer"><img alt="Contractor Sight - Jobsite photo to estimate, Connects Clients and Contractors | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1342237&amp;theme=light&amp;t=1796319066458" /></a></div>
-        <div className="hero-art"><img src="/contractorsight-feature.png" alt="ContractorSight: turn jobsite photos into clearer plans" /></div>
+        <div><p className="eyebrow">CONTRACTOR SIGHT BY KREISCHTECH</p><h2 id="product-title">Turn jobsite photos into project plans</h2><p className="intro">Turn jobsite photos into useful observations, cost estimates, and next steps. Keep projects moving with Ask Joe, project organization and customer connections through Branche.</p><div className="hub-actions"><a className="hub-button primary" href={appUrl}>Open Contractor Sight <span aria-hidden="true">↗</span></a><a className="hub-button secondary" href="#android">Get it on Android <span aria-hidden="true">↓</span></a></div><p className="fine">Use the web app on your phone, tablet, or computer.</p><a className="product-hunt-badge" href="https://www.producthunt.com/products/contractorsight-by-kreischtech?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-contractor-sight" target="_blank" rel="noopener noreferrer"><img alt="Contractor Sight - Jobsite photo to estimate, Connects Clients and Contractors | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1342237&amp;theme=light&amp;t=1796319066458" /></a></div>
+        <div className="hero-art"><img src="/contractorsight-feature.png" alt="Contractor Sight: turn jobsite photos into clearer plans" /></div>
       </section>
       <section className="hub-features" aria-labelledby="features-title"><p className="eyebrow">FROM PHOTO TO PLAN</p><h2 id="features-title">Less paperwork. More forward progress.</h2><div className="feature-grid">
         <article><span className="feature-number">01 / OBSERVE</span><h3>Start with a photo</h3><p>Analyze visible jobsite conditions, flag potential concerns, and add your own measurements and notes.</p></article>
@@ -36,10 +36,10 @@ export default function App() {
         <article><span className="feature-number">03 / ORGANIZE</span><h3>Keep the job together</h3><p>Bring project photos, work items, crews, and costs into one place, accessible from the field or your desk.</p></article>
       <article><span className="feature-number">04 / CONNECT</span><h3>Keep your customers informed</h3><p>Share progress, selected photos, milestones and expected completion through a private customer link. Exchange simple project messages while keeping internal finances private. No customer account or app download needed.</p></article></div><p className="judgment">You stay in charge. AI observations and estimates need your review; they do not certify structural safety, code compliance, or buildability.</p></section>
       <section className="access-section" id="get-started" aria-labelledby="access-title"><p className="eyebrow">CHOOSE HOW YOU WORK</p><h2 id="access-title">Your jobsite. Your device.</h2><div className="access-grid">
-        <article className="access-card"><span className="badge">WEB APP</span><h3>Open it. Get to work.</h3><p>Use ContractorSight in your browser on Android, iPhone, tablet, or computer. Sign in to your account to access your workspace.</p><a className="hub-button primary" href={appUrl}>Launch web app <span aria-hidden="true">↗</span></a><p className="fine">No app-store download required. Plans and AI allowances are shown in the app.</p></article>
-        <article className="access-card" id="android"><span className="badge muted">GOOGLE PLAY · TESTING</span><h3>Help shape the Android app.</h3><p>Our US open-testing release has been submitted for Google review. Check the invitation below for availability.</p><a className="hub-button secondary" href={testUrl}>Check Google Play test access <span aria-hidden="true">↗</span></a><p className="fine">Use your Google Play account. Access may be limited until Google approves the open test. Already an internal tester? Leave that program before joining another test.</p></article>
+        <article className="access-card"><span className="badge">WEB APP</span><h3>Open it. Get to work.</h3><p>Use Contractor Sight in your browser on Android, iPhone, tablet, or computer. Sign in to your account to access your workspace.</p><a className="hub-button primary" href={appUrl}>Launch web app <span aria-hidden="true">↗</span></a><p className="fine">No app-store download required. Plans and AI allowances are shown in the app.</p></article>
+        <article className="access-card" id="android"><span className="badge muted">GOOGLE PLAY · ANDROID</span><h3>Get Contractor Sight on Android.</h3><p>Download Contractor Sight from its public Google Play listing.</p><a className="hub-button secondary" href={playUrl}>Get it on Google Play <span aria-hidden="true">↗</span></a><p className="fine">Availability depends on your device and region.</p></article>
       </div></section>
-      <section className="hub-support"><div><p className="eyebrow">BUILT WITH CONTRACTORS</p><h2>Have a question or an idea?</h2><p>Tell us what would make your next job easier. Having work done? Recommend ContractorSight to your contractor for clearer progress updates and a simple place to ask questions.</p></div><a className="hub-button secondary" href="mailto:kreischtech@gmail.com">Contact KreischTech</a></section>
+      <section className="hub-support"><div><p className="eyebrow">BUILT WITH CONTRACTORS</p><h2>Have a question or an idea?</h2><p>Tell us what would make your next job easier. Having work done? Recommend Contractor Sight to your contractor for clearer progress updates and a simple place to ask questions.</p></div><a className="hub-button secondary" href="mailto:kreischtech@gmail.com">Contact KreischTech</a></section>
     </main>
     <footer className="hub-footer"><div><strong>KreischTech</strong><p>Kreischtech Contractors LLC, doing business as KreischTech</p></div><a href="mailto:kreischtech@gmail.com">kreischtech@gmail.com</a></footer>
   </div>;
