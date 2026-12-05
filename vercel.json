@@ -1,1 +1,31 @@
-{"buildCommand":"npm run build","outputDirectory":"dist","rewrites":[{"source":"/demo","destination":"/demo.html"},{"source":"/((?!assets/).*)","destination":"/index.html"}]}
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/contractorsight",
+      "destination": "/contractorsight.html"
+    },
+    {
+      "source": "/demo",
+      "destination": "/demo.html"
+    },
+    {
+      "source": "/((?!assets/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "kreischtech.vercel.app"
+        }
+      ],
+      "destination": "https://kreischtech.com/:path*",
+      "permanent": true
+    }
+  ]
+}
