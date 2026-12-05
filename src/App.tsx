@@ -1,7 +1,7 @@
 import './Hub.css';
 
 const appUrl = 'https://contractorsight-pilot.onrender.com/';
-const consultingEmail = 'mailto:kreischtech@gmail.com?subject=KreischTech%20consulting%20inquiry';
+const consultingEmail = 'mailto:rkreischer@kreischtech.com?subject=KreischTech%20consulting%20inquiry';
 const playUrl = 'https://play.google.com/store/apps/details?id=com.kreischtech.contractorsight';
 
 export default function App() {
@@ -39,8 +39,8 @@ export default function App() {
         <article className="access-card"><span className="badge">WEB APP</span><h3>Open it. Get to work.</h3><p>Use Contractor Sight in your browser on Android, iPhone, tablet, or computer. Sign in to your account to access your workspace.</p><a className="hub-button primary" href={appUrl}>Launch web app <span aria-hidden="true">↗</span></a><p className="fine">No app-store download required. Plans and AI allowances are shown in the app.</p></article>
         <article className="access-card" id="android"><span className="badge muted">GOOGLE PLAY · ANDROID</span><h3>Get Contractor Sight on Android.</h3><p>Download Contractor Sight from its public Google Play listing.</p><a className="hub-button secondary" href={playUrl}>Get it on Google Play <span aria-hidden="true">↗</span></a><p className="fine">Availability depends on your device and region.</p></article>
       </div></section>
-      <section className="hub-support"><div><p className="eyebrow">BUILT WITH CONTRACTORS</p><h2>Have a question or an idea?</h2><p>Tell us what would make your next job easier. Having work done? Recommend Contractor Sight to your contractor for clearer progress updates and a simple place to ask questions.</p></div><a className="hub-button secondary" href="mailto:kreischtech@gmail.com">Contact KreischTech</a></section>
+      <section className="hub-support"><div><p className="eyebrow">BUILT WITH CONTRACTORS</p><h2>Have a question or an idea?</h2><p>Tell us what would make your next job easier. Having work done? Recommend Contractor Sight to your contractor for clearer progress updates and a simple place to ask questions.</p></div><a className="hub-button secondary" href="mailto:rkreischer@kreischtech.com">Contact KreischTech</a></section>
     </main>
-    <footer className="hub-footer"><div><strong>KreischTech</strong><p>Kreischtech Contractors LLC, doing business as KreischTech</p></div><a href="mailto:kreischtech@gmail.com">kreischtech@gmail.com</a></footer>
+    <footer className="hub-footer"><div><strong>KreischTech</strong><p>Kreischtech Contractors LLC, doing business as KreischTech</p></div><a href="mailto:rkreischer@kreischtech.com">rkreischer@kreischtech.com</a></footer>
   </div>;
 }
