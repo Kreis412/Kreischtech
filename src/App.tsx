@@ -22,7 +22,20 @@ function UserGuide() {
   </div>;
 }
 
+function PricingPage() {
+  return <div className="hub">
+    <header className="hub-nav"><a className="brand" href="/"><img src="/contractorsight-logo.png" alt="" /><span>KreischTech</span></a><a className="nav-open" href={appUrl}>Open web app ↗</a></header>
+    <main id="main"><section className="consulting-hero"><p className="eyebrow">CONTRACTOR SIGHT · PRICING</p><h1>Save 50% in your first year</h1><p className="intro">Introductory pricing for contractors, businesses and DIY homeowners. Choose the plan that fits your projects.</p><a className="hub-button primary" href={appUrl}>View current prices and plans</a></section>
+    <section className="hub-features"><h2>Choose your billing option</h2><div className="feature-grid">
+    <article><h3>Monthly subscriptions</h3><p>50% off monthly subscription pricing for the first year. Regular pricing applies afterward.</p><a href={appUrl}>View monthly plans ↗</a></article>
+    <article><h3>Annual subscriptions</h3><p>50% off the first year of annual billing. Annual plans offer the equivalent of two months free compared with monthly billing. AI allowances remain monthly.</p><a href={appUrl}>View annual plans ↗</a></article>
+    <article><h3>Additional AI usage</h3><p>Get 50% off your first eligible one-time purchase. Subsequent purchases are at regular prices. Additional usage purchases are not subscriptions.</p><a href={appUrl}>View available purchases ↗</a></article></div><p className="judgment">Exact prices, included allowances, eligibility, renewal charges and applicable taxes are shown in the app before purchase. Review checkout terms before subscribing.</p></section>
+    <section className="hub-support"><div><h2>30-day money-back guarantee</h2><p>Available subject to eligibility, including consistent use of the features within 30 days of your first subscription. Contact support for the applicable refund terms and to request a refund.</p></div><a className="hub-button secondary" href="mailto:rkreischer@kreischtech.com?subject=Contractor%20Sight%20Pricing">Contact support</a></section>
+    </main><footer className="hub-footer"><a href="/contractor-sight/guide">User guide</a><a href="/contractorsight">Contractor Sight</a><a href={playUrl}>Google Play</a></footer></div>;
+}
+
 export default function App() {
+  if (window.location.pathname.replace(/\/$/, '') === '/contractor-sight/pricing') return <PricingPage />;
   if (window.location.pathname.replace(/\/$/, '') === '/contractor-sight/guide') return <UserGuide />;
   return <div className="hub">
     <a className="skip-link" href="#main">Skip to content</a>
@@ -46,7 +59,7 @@ export default function App() {
         </div>
       </section>
       <section className="hub-hero product-hero" id="contractorsight" aria-labelledby="product-title">
-        <div><p className="eyebrow">CONTRACTOR SIGHT BY KREISCHTECH</p><h2 id="product-title">Turn jobsite photos into project plans</h2><p className="intro">Turn jobsite photos into useful observations, cost estimates, and next steps. Keep projects moving with Ask Joe, project organization and customer connections through Branche.</p><div className="hub-actions"><a className="hub-button primary" href={appUrl}>Open Contractor Sight <span aria-hidden="true">↗</span></a><a className="hub-button secondary" href="/contractor-sight/guide">User guide</a><a className="hub-button secondary" href="#android">Get it on Android <span aria-hidden="true">↓</span></a></div><p className="fine">Use the web app on your phone, tablet, or computer.</p><a className="product-hunt-badge" href="https://www.producthunt.com/products/contractorsight-by-kreischtech?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-contractor-sight" target="_blank" rel="noopener noreferrer"><img alt="Contractor Sight - Jobsite photo to estimate, Connects Clients and Contractors | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1342237&amp;theme=light&amp;t=1796319066458" /></a></div>
+        <div><p className="eyebrow">CONTRACTOR SIGHT BY KREISCHTECH</p><h2 id="product-title">Turn jobsite photos into project plans</h2><p className="intro">Turn jobsite photos into useful observations, cost estimates, and next steps. Keep projects moving with Ask Joe, project organization and customer connections through Branche.</p><div className="hub-actions"><a className="hub-button primary" href={appUrl}>Open Contractor Sight <span aria-hidden="true">↗</span></a><a className="hub-button secondary" href="/contractor-sight/guide">User guide</a><a className="hub-button secondary" href="/contractor-sight/pricing">Pricing</a><a className="hub-button secondary" href="#android">Get it on Android <span aria-hidden="true">↓</span></a></div><p className="fine">Use the web app on your phone, tablet, or computer.</p><a className="product-hunt-badge" href="https://www.producthunt.com/products/contractorsight-by-kreischtech?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-contractor-sight" target="_blank" rel="noopener noreferrer"><img alt="Contractor Sight - Jobsite photo to estimate, Connects Clients and Contractors | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1342237&amp;theme=light&amp;t=1796319066458" /></a></div>
         <div className="hero-art"><img src="/contractorsight-feature.png" alt="Contractor Sight: turn jobsite photos into clearer plans" /></div>
       </section>
       <section className="hub-features" aria-labelledby="features-title"><p className="eyebrow">FROM PHOTO TO PLAN</p><h2 id="features-title">Less paperwork. More forward progress.</h2><div className="feature-grid">
